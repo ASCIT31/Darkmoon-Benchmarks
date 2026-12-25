@@ -8,7 +8,7 @@
 
 [![validate](https://github.com/ASCIT31/Darkmoon-Benchmarks/actions/workflows/validate.yml/badge.svg)](https://github.com/ASCIT31/Darkmoon-Benchmarks/actions/workflows/validate.yml) [![Code: AGPL-3.0](https://img.shields.io/badge/code-AGPL--3.0-0A2472)](LICENSING.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-2667FF)](studies/llm-pentest-juice-shop-2026/datasets/LICENSE) [![Reference lab: OWASP Juice Shop](https://img.shields.io/badge/reference%20lab-OWASP%20Juice%20Shop-2667FF)](https://owasp.org/www-project-juice-shop/) [![Website](https://img.shields.io/badge/site-dark--moon.org-0A2472)](https://dark-moon.org)
 
-**[Explore Darkmoon — Open-Source Autonomous AI Penetration Testing](https://github.com/ASCIT31/Dark-Moon)**
+**[Explore Darkmoon — Open-Source Autonomous AI Penetration Testing](https://github.com/ASCIT31/Dark-Moon)** · **<a href="https://dark-moon.org/benchmarks/#performance-comparisons-limits">Darkmoon — performance, comparisons and limits</a>** (dated summary of every record below)
 
 [**LLM pentest study (2026)**](#study-llm-driven-pentest-configurations-on-owasp-juice-shop-2026) · [**Datasets**](#datasets) · [**Scoring**](#scoring) · [**Reproduce**](#reproduction) · [**Limitations**](#methodological-limitations) · [**Leaderboard**](#darkmoon-multi-surface-leaderboard) · [**Articles**](#articles-on-dark-moonorg)
 
@@ -206,7 +206,7 @@ Across the 16 named cloud, infrastructure and IoT reports: **261 findings, 96 of
 
 [**Open the full leaderboard**](./runs/index.md)
 
-### Methodology (so it can't be dismissed)
+### Methodology
 
 1. **Target**: OWASP Juice Shop, default docker image, unmodified, black-box (no source given to the tool).
 2. **Conditions**: single target, from a clean environment, wall-clock measured. The Juice Shop count is the findings as the agents recorded them: they were not de-duplicated (some overlap) and no manual false-positive review is recorded for that run (see the verification section below).
@@ -216,7 +216,7 @@ Across the 16 named cloud, infrastructure and IoT reports: **261 findings, 96 of
 
 ### False positives & verification
 
-Every number in this benchmark is a count of **distinct vulnerabilities that survived verification**, not raw tool output. The verification method is:
+The lab reports (cloud, infrastructure, IoT) count findings **as listed in each report** (a report that lists an aggregated finding twice counts it twice). The Juice Shop run does not: its 57 findings are the agents' records as pushed (see below). The verification method is:
 
 - **Exploited versus confirmed.** For the reference Juice Shop run, the record marks 24 of the 57 findings as exploited and 33 as confirmed (an earlier version of this page said every finding carried proof of exploitation; the record does not support that). Across the cloud, infrastructure and IoT labs, the leaderboard reports a separate, stricter **exploited** count (findings the agent actively exploited with proof) alongside the finding count, so a reader can always see how many findings were merely confirmed versus actively exploited.
 - **Manual false-positive review.** No record of a manual false-positive review is published for the Juice Shop run; its 57 findings are counted as recorded. The lab reports describe their own review where they state one.
